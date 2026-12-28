@@ -1,243 +1,206 @@
 <div align="center">
 
-<!-- Animated Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0AEFFF,50:0066FF,100:000000&height=200&section=header&text=Dexel%20Software%20Solutions&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Secure%20%7C%20Scalable%20%7C%20Intelligent%20Systems&descAlignY=58&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:0A1F44,100:90EE90&height=220&section=header&text=Dexel%20Software%20Solutions&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Secure%20%E2%80%A2%20Scalable%20%E2%80%A2%20Intelligent%20Software%20Engineering&descAlignY=57&descSize=17" alt="Dexel Software Solutions" />
 
-</div>
- 
-<div align="center">
-
-<!-- Animated Typing SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=0AEFFF&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=60&lines=Enterprise-Grade+Software+Engineering+%F0%9F%9A%80;Secure+%2B+Scalable+%2B+Intelligent+Systems+%F0%9F%94%90;Engineering+Technology+That+Lasts+%E2%9C%85;AI+%7C+Cyber+Security+%7C+Full-Stack+Dev+%F0%9F%A7%A0" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&pause=1000&color=90EE90&background=0A1F4400&center=true&vCenter=true&width=700&height=50&lines=Enterprise-Grade+Software+Engineering;Secure+%2B+Scalable+%2B+Intelligent+Systems;AI+%7C+Cyber+Security+%7C+Full-Stack+Development" alt="Typing animation" />
 
 <br/>
 
-<!-- Animated Badges -->
-![GitHub followers](https://img.shields.io/github/followers/Dexel-Software-Solutions?style=for-the-badge&color=0AEFFF&labelColor=0d1117&logo=github)
-![Profile Views](https://komarev.com/ghpvc/?username=Dexel-Software-Solutions&label=Profile+Views&color=0AEFFF&style=for-the-badge)
-[![Email](https://img.shields.io/badge/Email-dexelsoftwaresolutions@gmail.com-0AEFFF?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0d1117)](mailto:dexelsoftwaresolutions@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat%20Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0d1117)](https://wa.me/94729504289)
+[![Followers](https://img.shields.io/github/followers/Dexel-Software-Solutions?style=for-the-badge&logo=github&color=90EE90&labelColor=0A1F44)](https://github.com/Dexel-Software-Solutions?tab=followers)
+![Profile Views](https://komarev.com/ghpvc/?username=Dexel-Software-Solutions&label=Profile+Views&color=0A1F44&style=for-the-badge)
+[![Email](https://img.shields.io/badge/Email-Contact_Us-90EE90?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:dexelsoftwaresolutions@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-90EE90?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=000000)](https://wa.me/94729504289)
 
 </div>
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+## 🏢 About Us
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40"> Company Overview
+**Dexel Software Solutions** is a software engineering company delivering secure, scalable and high-performance digital solutions for businesses and organizations worldwide.
 
-**Dexel Software Solutions** is a **professional software engineering company** delivering  
-**secure, scalable, and high-performance digital solutions** for businesses and organizations worldwide.
+We follow industry-standard engineering practices, security-first development and clean, maintainable architectures designed for long-term success.
 
-We follow **industry-standard engineering practices**, **security-first development**, and  
-**clean, maintainable architectures** designed for long-term success.
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+- 👤 **Lead:** Demiyan Dissanayake
+- 📍 **Location:** Dankotuwa, Sri Lanka
+- 🎯 **Focus:** Enterprise software, cyber security, AI and full-stack development
 
 ---
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> Core Services
-
-<div align="center">
+## 💼 Core Services
 
 | 🖥️ Enterprise Software | 🌐 Web & Mobile Apps | 🤖 AI & Automation |
 |:---:|:---:|:---:|
-| Custom enterprise-grade systems | Full-stack web & mobile engineering | AI-driven systems & intelligent automation |
-
-| 🔐 Cyber Security | 🖱️ Desktop Applications | ⚙️ Business Solutions |
-|:---:|:---:|:---:|
-| Threat analysis & security tools | Cross-platform desktop apps | Custom workflow optimization |
-
-</div>
+| Custom enterprise-grade systems | Full-stack web and mobile engineering | AI-driven systems and intelligent automation |
+| **🔐 Cyber Security** | **🖱️ Desktop Applications** | **⚙️ Business Solutions** |
+| Threat analysis and security tools | Cross-platform desktop apps | Custom workflow optimization |
 
 ---
 
-## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="35"> Technology Stack
+## 🛠️ Technology Stack
 
 <div align="center">
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-0A1F44?style=for-the-badge&logo=openjdk&logoColor=90EE90)
+![Python](https://img.shields.io/badge/Python-0A1F44?style=for-the-badge&logo=python&logoColor=90EE90)
+![C](https://img.shields.io/badge/C-0A1F44?style=for-the-badge&logo=c&logoColor=90EE90)
+![C#](https://img.shields.io/badge/C%23-0A1F44?style=for-the-badge&logo=dotnet&logoColor=90EE90)
+![Go](https://img.shields.io/badge/Go-0A1F44?style=for-the-badge&logo=go&logoColor=90EE90)
+![Rust](https://img.shields.io/badge/Rust-0A1F44?style=for-the-badge&logo=rust&logoColor=90EE90)
+![PHP](https://img.shields.io/badge/PHP-0A1F44?style=for-the-badge&logo=php&logoColor=90EE90)
+![JavaScript](https://img.shields.io/badge/JavaScript-0A1F44?style=for-the-badge&logo=javascript&logoColor=90EE90)
+![TypeScript](https://img.shields.io/badge/TypeScript-0A1F44?style=for-the-badge&logo=typescript&logoColor=90EE90)
+![Bash](https://img.shields.io/badge/Bash-0A1F44?style=for-the-badge&logo=gnubash&logoColor=90EE90)
 
 **Frontend & Mobile**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=90EE90)
+![React Native](https://img.shields.io/badge/React_Native-000000?style=for-the-badge&logo=react&logoColor=90EE90)
+![Flutter](https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=90EE90)
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=90EE90)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=90EE90)
 
 **Backend & Databases**
 
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0A1F44?style=for-the-badge&logo=nodedotjs&logoColor=90EE90)
+![Express](https://img.shields.io/badge/Express-0A1F44?style=for-the-badge&logo=express&logoColor=90EE90)
+![Spring](https://img.shields.io/badge/Spring-0A1F44?style=for-the-badge&logo=spring&logoColor=90EE90)
+![MySQL](https://img.shields.io/badge/MySQL-0A1F44?style=for-the-badge&logo=mysql&logoColor=90EE90)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0A1F44?style=for-the-badge&logo=postgresql&logoColor=90EE90)
+![MongoDB](https://img.shields.io/badge/MongoDB-0A1F44?style=for-the-badge&logo=mongodb&logoColor=90EE90)
 
 **DevOps & Cloud**
 
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=90EE90)
+![AWS](https://img.shields.io/badge/AWS-000000?style=for-the-badge&logoColor=90EE90)
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=90EE90)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=90EE90)
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
 ---
-
-## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="35"> Flagship Projects
 
 ## 🚀 Flagship Projects
 
-<div align="center">
-
-| 🚀 Project | 🧠 Description | ⚙️ Stack | 🎯 Domain |
-|---|---|---|---|
-| **MiniKV** | A lightweight, Redis-inspired in-memory key-value server built with C11, Linux epoll, RESP2, TTL expiration, and AOF persistence|C|🔑Security|
-| **MIRAGE** | Deception-first security framework with honeypots & attacker traps | Python | 🛡️ Cyber Defense |
-| **Phantom Framework** | Modular pentesting framework with OSINT & automation | Python | 👻 Offensive Security |
-| **Auto Bug Finder** | Static analyzer detecting vulnerabilities in codebases | Python | 🔴 DevSecOps |
-| **Subdomain Hunter** | Multi-source subdomain enumeration & risk scoring | Python | 🌐 Recon |
-| **PortSentinel** | Real-time port monitoring with anomaly detection | Java | 🔬 Network Security |
-| **Linux Command Center** | GUI-based Linux command suite (200+ tools) | Python | 🖥️ Utility |
-
-</div>
+| Project | Description | Stack |
+|---|---|---|
+| [**MiniKV**](https://github.com/Dexel-Software-Solutions/MiniKV) | Redis-inspired in-memory key-value server with epoll, RESP2, TTL and AOF persistence | C11 |
+| [**TraceLens**](https://github.com/Dexel-Software-Solutions/TraceLens) | Privacy-first network forensics with TCP correlation, anomaly detection and PCAP analysis | C#, .NET |
+| [**PipelineGuard**](https://github.com/Dexel-Software-Solutions/pipelineguard) | Zero-dependency CI/CD security auditor with auto-fix and SARIF output | Python |
+| [**PHANTOMNET**](https://github.com/Dexel-Software-Solutions/PHANTOMNET) | AI-driven Moving Target Defense using deceptive network topologies | Python |
+| [**MIRAGE**](https://github.com/Dexel-Software-Solutions/MIRAGE) | Deception-first security framework with honeypots and decoy services | Python |
+| [**VEXA**](https://github.com/Dexel-Software-Solutions/VEXA-Realtime-Chat-App) | Cross-platform real-time mobile chat application | React Native, Node.js, MySQL |
 
 ---
 
-## <img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="35"> Full Project Portfolio
+## 📂 Project Portfolio
 
-<div align="center">
-
-| 🧩 Project | 📌 Overview | ⚙️ Tech | 🏷️ Category |
-|---|---|---|---|
-| **MiniKV** | A lightweight, Redis-inspired in-memory key-value server built with C11, Linux epoll, RESP2, TTL expiration, and AOF persistence|C|🔑Security|
-| **GHOSTWRITER** | Behavioral threat intelligence engine tracking attacker patterns | Go | 🛡️ Threat Intelligence |
-| **AI Meeting Assistant** | AI-powered smart meeting overlay & assistant | Python | 🤖 AI Systems |
-| **MIRAGE** | Deception-based cyber defense framework | Python | 🛡️ Security |
-| **Phantom Framework** | Advanced pentesting & recon toolkit | Python | 👻 Offensive Security |
-| **Auto Bug Finder** | Static vulnerability scanner (Python/Java) | Python | 🔴 DevSecOps |
-| **Subdomain Hunter** | Subdomain discovery & recon engine | Python | 🌐 Recon |
-| **DEXEL IP INTEL** | IP intelligence & threat scoring system | Python | 🌍 Intelligence |
-| **Honeypot Detector** | Local network honeypot detection tool | Python | 🛡️ Security |
-| **Anon Encrypter** | Multi-layer encryption system | Python | 🔒 Cryptography |
-| **Password Security Auditor** | Password strength & breach analyzer | Python | 🔐 Security |
-| **CyberForge** | Bash-based cybersecurity toolkit (20+ modules) | Bash | 🔧 Toolkit |
-| **Linux Command Center** | GUI Linux command utility suite | Python | 🖥️ Utility |
-| **PortSentinel** | Network port monitoring system | Java | 🔬 Network |
-| **NexusJS Framework** | Experimental JavaScript framework | JS | ⚡ Framework |
-| **NovaCSS Framework** | Utility-first CSS framework | CSS | 🎨 UI Framework |
-| **Dexel Clock** | Lightweight desktop clock app | Python | ⏰ Utility |
-
-</div>
-
----
-## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35"> GitHub Metrics
-
-<div align="center">
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=Dexel-Software-Solutions&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0AEFFF&icon_color=0AEFFF&text_color=ffffff"/>
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dexel-Software-Solutions&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=0AEFFF&text_color=c9d1d9"/>
-
-</div>
-
-<div align="center">
-
-<img
-src="https://streak-stats.demolab.com?user=Dexel-Software-Solutions&theme=tokyonight&hide_border=true&background=0d1117&stroke=0AEFFF&ring=0AEFFF&fire=FF6B35&currStreakLabel=0AEFFF"/>
-
-</div>
-
-<div align="center">
-
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=Dexel-Software-Solutions&bg_color=0d1117&color=0AEFFF&line=0066FF&point=ffffff&area=true&hide_border=true"
-width="95%"/>
-
-</div>
----
-
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="40"> Quality & Security Standards
-
-<div align="center">
-
-```
-╔══════════════════════════════════════════════════════════╗
-║            DEXEL QUALITY ASSURANCE STANDARDS            ║
-╠══════════════════════════════════════════════════════════╣
-║  ✔  Secure-by-Design Development                        ║
-║  ✔  Role-Based Access Control (RBAC)                    ║
-║  ✔  Data Encryption & Compliance Awareness              ║
-║  ✔  Modular & Scalable Architectures                    ║
-║  ✔  Performance Optimization                            ║
-║  ✔  Clean & Maintainable Codebases                      ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="35"> Contact & Business Information
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/📧_Business_Email-dexelsoftwaresolutions@gmail.com-0AEFFF?style=for-the-badge&labelColor=0d1117)](mailto:dexelsoftwaresolutions@gmail.com)
-
-[![GitHub](https://img.shields.io/badge/🐙_GitHub-DexelSoftwareSolutions-181717?style=for-the-badge&logo=github&labelColor=0d1117)](https://github.com/Dexel-Software-Solutions)
-
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Dexel_Software_Solutions-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://linkedin.com)
-
-[![WhatsApp](https://img.shields.io/badge/💬_WhatsApp-Chat_with_Dexel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0d1117)](https://wa.me/94729504289)
-
-[![Website](https://img.shields.io/badge/🌍_Website-Coming_Soon-FF6B35?style=for-the-badge&labelColor=0d1117)](#)
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/dxn6fRlTIShoeBr69N/giphy.gif" width="35"> Collaboration & Partnerships
-
-<div align="center">
-
-We are open to working with amazing teams and organizations:
-
-![Long-term Enterprise Projects](https://img.shields.io/badge/✅-Long--term_Enterprise_Projects-0AEFFF?style=flat-square&labelColor=0d1117)
-![Security-focused Development](https://img.shields.io/badge/✅-Security--focused_Development-0AEFFF?style=flat-square&labelColor=0d1117)
-![Startup & SaaS Partnerships](https://img.shields.io/badge/✅-Startup_%26_SaaS_Partnerships-0AEFFF?style=flat-square&labelColor=0d1117)
-![Open-source Collaborations](https://img.shields.io/badge/✅-Open--source_Collaborations-0AEFFF?style=flat-square&labelColor=0d1117)
-
-📩 For inquiries, contact us via **[email](mailto:dexelsoftwaresolutions@gmail.com)** or **[GitHub](https://github.com/Dexel-Software-Solutions)**
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
----
-
-<div align="center">
-
-<!-- Animated Snake Graph - uncomment and update username if GitHub Actions is enabled -->
-<!-- <img src="https://raw.githubusercontent.com/Dexel-Software-Solutions/Dexel-Software-Solutions/output/github-contribution-grid-snake-dark.svg" /> -->
-
-<!-- Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0066FF,100:0AEFFF&height=120&section=footer&text=Dexel%20Software%20Solutions&fontSize=24&fontColor=ffffff&fontAlignY=65&animation=twinkling" />
-
+<details open>
+<summary><b>🔐 Cyber Security & Network</b></summary>
 <br/>
 
-![Visitors](https://komarev.com/ghpvc/?username=Dexel-Software-Solutions&label=Company%20Profile%20Views&color=0AEFFF&style=flat-square)
+| Project | Overview | Tech |
+|---|---|---|
+| [Phantom Framework](https://github.com/Dexel-Software-Solutions/Phantom-Framework) | Modular penetration testing: OSINT, recon, scanning and reporting | Python |
+| [GHOSTWRITER](https://github.com/Dexel-Software-Solutions/GHOSTWRITER) | Behavioral threat intelligence engine | Go |
+| [CyberForge](https://github.com/Dexel-Software-Solutions/CyberForge) | Security toolkit with 20+ modules | Bash |
+| [PortSentinel](https://github.com/Dexel-Software-Solutions/PortSentinel) | Real-time port monitoring and anomaly detection | Java |
+| [Subdomain Hunter](https://github.com/Dexel-Software-Solutions/Subdomain-hunter) | Multi-source subdomain enumeration and risk scoring | Python |
+| [DEXEL IP INTEL](https://github.com/Dexel-Software-Solutions/DEXEL-IP-INTEL) | IP intelligence and risk analysis | Python |
+| [Honeypot Detector](https://github.com/Dexel-Software-Solutions/Honeypot-detector) | Local network honeypot detection and analysis | Python |
+| [Password Security Auditor](https://github.com/Dexel-Software-Solutions/Advanced-Password-Security-Auditor) | Password strength and breach analysis | Python |
+| [Anon Encrypter](https://github.com/Dexel-Software-Solutions/Anon-Encrypter) | Multi-layer text and file encryption | Python |
 
-**Dexel Software Solutions**
-*Secure • Scalable • Intelligent Software Engineering*
+</details>
+
+<details>
+<summary><b>🧪 DevSecOps & Code Security</b></summary>
+<br/>
+
+| Project | Overview | Tech |
+|---|---|---|
+| [Auto Bug Finder](https://github.com/Dexel-Software-Solutions/Auto-bug-finder) | Static code analyzer for Python and Java | Python |
+| [dexdrop](https://github.com/Dexel-Software-Solutions/dexdrop) | Scanner for secrets, misconfigurations and vulnerable dependencies | Python |
+| [Python Script Encoder](https://github.com/Dexel-Software-Solutions/Python-script-encoder) | Multi-layer Python source encoder | Python |
+
+</details>
+
+<details>
+<summary><b>🌐 Web, Mobile, AI & Data</b></summary>
+<br/>
+
+| Project | Overview | Tech |
+|---|---|---|
+| [Employee Performance Management System](https://github.com/Dexel-Software-Solutions/Employee-Performance-Management-System) | Role-based dashboards, KPI tracking and evaluations | PHP, JS, SQL |
+| [AI Meeting Assistant](https://github.com/Dexel-Software-Solutions/AI-MEETING-ASSISTANT) | Compact AI meeting overlay | Python |
+| [Medical Centre Management DB](https://github.com/Dexel-Software-Solutions/Medical-Centre-Management-DB) | Normalized relational database design | MySQL |
+| [NexusJS Framework](https://github.com/Dexel-Software-Solutions/NexusJS-Framework) | JavaScript framework with signals, router and store | JavaScript |
+| [NovaCSS Framework](https://github.com/Dexel-Software-Solutions/NovaCSS-Framework) | Utility-first CSS framework with dark mode | CSS |
+
+</details>
+
+<details>
+<summary><b>🖥️ Desktop Apps, Utilities & Learning</b></summary>
+<br/>
+
+| Project | Overview | Tech |
+|---|---|---|
+| [ScreenHealthGuard](https://github.com/Dexel-Software-Solutions/ScreenHealthGuard) | 20-20-20 eye care tray app with weekly reports | C#, .NET |
+| [Linux Command Center](https://github.com/Dexel-Software-Solutions/Linux-Command-Center) | Terminal GUI suite with 200+ commands | Python |
+| [PythonMasterApp](https://github.com/Dexel-Software-Solutions/PythonMasterApp) | Offline Python learning platform | Python, Tkinter |
+| [Image to HTML Converter](https://github.com/Dexel-Software-Solutions/ImageToHTMLPayloadConverter) | Converts image data into HTML-compatible payloads | C |
+| [Dexel Clock](https://github.com/Dexel-Software-Solutions/Dexel-Clock) | Sleek desktop clock | Desktop |
+
+</details>
+
+---
+
+## 📊 GitHub Metrics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dexel-Software-Solutions&show_icons=true&bg_color=0A1F44&title_color=90EE90&icon_color=90EE90&text_color=FFFFFF&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dexel-Software-Solutions&layout=compact&bg_color=0A1F44&title_color=90EE90&text_color=FFFFFF&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=Dexel-Software-Solutions&background=000000&ring=90EE90&fire=90EE90&currStreakLabel=90EE90&sideLabels=90EE90&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA&stroke=0A1F44&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 🛡️ Quality & Security Standards
+
+| ✅ Secure-by-Design Development | ✅ Role-Based Access Control (RBAC) |
+|---|---|
+| ✅ **Data Encryption & Compliance Awareness** | ✅ **Modular & Scalable Architectures** |
+| ✅ **Performance Optimization** | ✅ **Clean & Maintainable Codebases** |
+
+---
+
+## 🤝 Collaboration & Partnerships
+
+We are open to working with teams and organizations on:
+
+- 🏗️ Long-term enterprise projects
+- 🔐 Security-focused development
+- 🚀 Startup and SaaS partnerships
+- 🌍 Open-source collaborations
+
+---
+
+## 📬 Contact
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-dexelsoftwaresolutions%40gmail.com-0A1F44?style=for-the-badge&logo=gmail&logoColor=90EE90)](mailto:dexelsoftwaresolutions@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B94_72_950_4289-000000?style=for-the-badge&logo=whatsapp&logoColor=90EE90)](https://wa.me/94729504289)
+[![Facebook](https://img.shields.io/badge/Facebook-demiyan.dissanayake-0A1F44?style=for-the-badge&logo=facebook&logoColor=90EE90)](https://web.facebook.com/demiyan.dissanayake)
+[![Google](https://img.shields.io/badge/Find_Us-on_Google-000000?style=for-the-badge&logo=google&logoColor=90EE90)](https://share.google/sD7T5HaZHK314SOyR)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:90EE90,45:0A1F44,100:000000&height=120&section=footer" alt="footer" />
+
+**Dexel Software Solutions** · Secure • Scalable • Intelligent Software Engineering
 
 </div>
