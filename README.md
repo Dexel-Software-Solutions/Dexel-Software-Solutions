@@ -122,8 +122,8 @@ We follow industry-standard engineering practices, security-first development an
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dexel-Software-Solutions&show_icons=true&bg_color=FFFFFF&title_color=0A1F44&icon_color=2E9E5B&text_color=000000&border_color=90EE90" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dexel-Software-Solutions&layout=compact&bg_color=FFFFFF&title_color=0A1F44&text_color=000000&border_color=90EE90" alt="Top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Dexel-Software-Solutions&show_icons=true&bg_color=FFFFFF&title_color=0A1F44&icon_color=2E9E5B&text_color=000000&border_color=90EE90" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dexel-Software-Solutions&layout=compact&bg_color=FFFFFF&title_color=0A1F44&text_color=000000&border_color=90EE90" alt="Top languages" />
 
 </div>
 
