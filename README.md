@@ -1,15 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:0A1F44,100:90EE90&height=220&section=header&text=Dexel%20Software%20Solutions&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Secure%20%E2%80%A2%20Scalable%20%E2%80%A2%20Intelligent%20Software%20Engineering&descAlignY=57&descSize=17" alt="Dexel Software Solutions" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=E8F8EC&height=150&text=Dexel%20Software%20Solutions&fontSize=36&fontColor=0A1F44&fontAlignY=42&desc=Secure%20%E2%80%A2%20Scalable%20%E2%80%A2%20Intelligent%20Software%20Engineering&descAlignY=72&descSize=15" alt="Dexel Software Solutions" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&pause=1000&color=90EE90&background=0A1F4400&center=true&vCenter=true&width=700&height=50&lines=Enterprise-Grade+Software+Engineering;Secure+%2B+Scalable+%2B+Intelligent+Systems;AI+%7C+Cyber+Security+%7C+Full-Stack+Development" alt="Typing animation" />
-
-<br/>
-
-[![Followers](https://img.shields.io/github/followers/Dexel-Software-Solutions?style=for-the-badge&logo=github&color=90EE90&labelColor=0A1F44)](https://github.com/Dexel-Software-Solutions?tab=followers)
-![Profile Views](https://komarev.com/ghpvc/?username=Dexel-Software-Solutions&label=Profile+Views&color=0A1F44&style=for-the-badge)
-[![Email](https://img.shields.io/badge/Email-Contact_Us-90EE90?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:dexelsoftwaresolutions@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-90EE90?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=000000)](https://wa.me/94729504289)
+[![Email](https://img.shields.io/badge/Email-0A1F44?style=flat-square&logo=gmail&logoColor=white)](mailto:dexelsoftwaresolutions@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-000000?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/94729504289)
+[![Followers](https://img.shields.io/github/followers/Dexel-Software-Solutions?style=flat-square&logo=github&color=90EE90&labelColor=0A1F44)](https://github.com/Dexel-Software-Solutions?tab=followers)
 
 </div>
 
@@ -39,46 +34,12 @@ We follow industry-standard engineering practices, security-first development an
 
 ## 🛠️ Technology Stack
 
-<div align="center">
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-0A1F44?style=for-the-badge&logo=openjdk&logoColor=90EE90)
-![Python](https://img.shields.io/badge/Python-0A1F44?style=for-the-badge&logo=python&logoColor=90EE90)
-![C](https://img.shields.io/badge/C-0A1F44?style=for-the-badge&logo=c&logoColor=90EE90)
-![C#](https://img.shields.io/badge/C%23-0A1F44?style=for-the-badge&logo=dotnet&logoColor=90EE90)
-![Go](https://img.shields.io/badge/Go-0A1F44?style=for-the-badge&logo=go&logoColor=90EE90)
-![Rust](https://img.shields.io/badge/Rust-0A1F44?style=for-the-badge&logo=rust&logoColor=90EE90)
-![PHP](https://img.shields.io/badge/PHP-0A1F44?style=for-the-badge&logo=php&logoColor=90EE90)
-![JavaScript](https://img.shields.io/badge/JavaScript-0A1F44?style=for-the-badge&logo=javascript&logoColor=90EE90)
-![TypeScript](https://img.shields.io/badge/TypeScript-0A1F44?style=for-the-badge&logo=typescript&logoColor=90EE90)
-![Bash](https://img.shields.io/badge/Bash-0A1F44?style=for-the-badge&logo=gnubash&logoColor=90EE90)
-
-**Frontend & Mobile**
-
-![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=90EE90)
-![React Native](https://img.shields.io/badge/React_Native-000000?style=for-the-badge&logo=react&logoColor=90EE90)
-![Flutter](https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=90EE90)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=90EE90)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=90EE90)
-
-**Backend & Databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-0A1F44?style=for-the-badge&logo=nodedotjs&logoColor=90EE90)
-![Express](https://img.shields.io/badge/Express-0A1F44?style=for-the-badge&logo=express&logoColor=90EE90)
-![Spring](https://img.shields.io/badge/Spring-0A1F44?style=for-the-badge&logo=spring&logoColor=90EE90)
-![MySQL](https://img.shields.io/badge/MySQL-0A1F44?style=for-the-badge&logo=mysql&logoColor=90EE90)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0A1F44?style=for-the-badge&logo=postgresql&logoColor=90EE90)
-![MongoDB](https://img.shields.io/badge/MongoDB-0A1F44?style=for-the-badge&logo=mongodb&logoColor=90EE90)
-
-**DevOps & Cloud**
-
-![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=90EE90)
-![AWS](https://img.shields.io/badge/AWS-000000?style=for-the-badge&logoColor=90EE90)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=90EE90)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=90EE90)
-
-</div>
+| Area | Technologies |
+|---|---|
+| **Languages** | Java, Python, C, C#, Go, Rust, PHP, JavaScript, TypeScript, Bash |
+| **Frontend & Mobile** | React, React Native, Flutter, HTML5, CSS3 |
+| **Backend & Databases** | Node.js, Express, Spring, MySQL, PostgreSQL, MongoDB |
+| **DevOps & Cloud** | Docker, AWS, Linux, GitHub Actions |
 
 ---
 
@@ -161,10 +122,8 @@ We follow industry-standard engineering practices, security-first development an
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dexel-Software-Solutions&show_icons=true&bg_color=0A1F44&title_color=90EE90&icon_color=90EE90&text_color=FFFFFF&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dexel-Software-Solutions&layout=compact&bg_color=0A1F44&title_color=90EE90&text_color=FFFFFF&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=Dexel-Software-Solutions&background=000000&ring=90EE90&fire=90EE90&currStreakLabel=90EE90&sideLabels=90EE90&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA&stroke=0A1F44&hide_border=true" alt="GitHub streak" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dexel-Software-Solutions&show_icons=true&bg_color=FFFFFF&title_color=0A1F44&icon_color=2E9E5B&text_color=000000&border_color=90EE90" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dexel-Software-Solutions&layout=compact&bg_color=FFFFFF&title_color=0A1F44&text_color=000000&border_color=90EE90" alt="Top languages" />
 
 </div>
 
@@ -192,14 +151,16 @@ We are open to working with teams and organizations on:
 
 ## 📬 Contact
 
+| Channel | Details |
+|---|---|
+| **Email** | [dexelsoftwaresolutions@gmail.com](mailto:dexelsoftwaresolutions@gmail.com) |
+| **WhatsApp** | [+94 72 950 4289](https://wa.me/94729504289) |
+| **Facebook** | [demiyan.dissanayake](https://web.facebook.com/demiyan.dissanayake) |
+| **Google** | [Find us on Google](https://share.google/sD7T5HaZHK314SOyR) |
+
+---
+
 <div align="center">
-
-[![Email](https://img.shields.io/badge/Email-dexelsoftwaresolutions%40gmail.com-0A1F44?style=for-the-badge&logo=gmail&logoColor=90EE90)](mailto:dexelsoftwaresolutions@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B94_72_950_4289-000000?style=for-the-badge&logo=whatsapp&logoColor=90EE90)](https://wa.me/94729504289)
-[![Facebook](https://img.shields.io/badge/Facebook-demiyan.dissanayake-0A1F44?style=for-the-badge&logo=facebook&logoColor=90EE90)](https://web.facebook.com/demiyan.dissanayake)
-[![Google](https://img.shields.io/badge/Find_Us-on_Google-000000?style=for-the-badge&logo=google&logoColor=90EE90)](https://share.google/sD7T5HaZHK314SOyR)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:90EE90,45:0A1F44,100:000000&height=120&section=footer" alt="footer" />
 
 **Dexel Software Solutions** · Secure • Scalable • Intelligent Software Engineering
 
