@@ -10,29 +10,29 @@
 
 ---
 
-## 🏢 About Us
+## About Us
 
 **Dexel Software Solutions** is a software engineering company delivering secure, scalable and high-performance digital solutions for businesses and organizations worldwide.
 
 We follow industry-standard engineering practices, security-first development and clean, maintainable architectures designed for long-term success.
 
-- 👤 **Lead:** Demiyan Dissanayake
-- 📍 **Location:** Dankotuwa, Sri Lanka
-- 🎯 **Focus:** Enterprise software, cyber security, AI and full-stack development
+- **Lead:** Demiyan Dissanayake
+- **Location:** Dankotuwa, Sri Lanka
+- **Focus:** Enterprise software, cyber security, AI and full-stack development
 
 ---
 
-## 💼 Core Services
+## Core Services
 
-| 🖥️ Enterprise Software | 🌐 Web & Mobile Apps | 🤖 AI & Automation |
+| Enterprise Software | Web & Mobile Apps | AI & Automation |
 |:---:|:---:|:---:|
 | Custom enterprise-grade systems | Full-stack web and mobile engineering | AI-driven systems and intelligent automation |
-| **🔐 Cyber Security** | **🖱️ Desktop Applications** | **⚙️ Business Solutions** |
+| **Cyber Security** | **Desktop Applications** | **Business Solutions** |
 | Threat analysis and security tools | Cross-platform desktop apps | Custom workflow optimization |
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Area | Technologies |
 |---|---|
@@ -43,7 +43,7 @@ We follow industry-standard engineering practices, security-first development an
 
 ---
 
-## 🚀 Flagship Projects
+## Flagship Projects
 
 | Project | Description | Stack |
 |---|---|---|
@@ -56,10 +56,10 @@ We follow industry-standard engineering practices, security-first development an
 
 ---
 
-## 📂 Project Portfolio
+## Project Portfolio
 
 <details open>
-<summary><b>🔐 Cyber Security & Network</b></summary>
+<summary><b>Cyber Security & Network</b></summary>
 <br/>
 
 | Project | Overview | Tech |
@@ -77,7 +77,7 @@ We follow industry-standard engineering practices, security-first development an
 </details>
 
 <details>
-<summary><b>🧪 DevSecOps & Code Security</b></summary>
+<summary><b>DevSecOps & Code Security</b></summary>
 <br/>
 
 | Project | Overview | Tech |
@@ -89,7 +89,7 @@ We follow industry-standard engineering practices, security-first development an
 </details>
 
 <details>
-<summary><b>🌐 Web, Mobile, AI & Data</b></summary>
+<summary><b>Web, Mobile, AI & Data</b></summary>
 <br/>
 
 | Project | Overview | Tech |
@@ -103,7 +103,7 @@ We follow industry-standard engineering practices, security-first development an
 </details>
 
 <details>
-<summary><b>🖥️ Desktop Apps, Utilities & Learning</b></summary>
+<summary><b>Desktop Apps, Utilities & Learning</b></summary>
 <br/>
 
 | Project | Overview | Tech |
@@ -118,7 +118,7 @@ We follow industry-standard engineering practices, security-first development an
 
 ---
 
-## 📊 GitHub Metrics
+## GitHub Metrics
 
 <div align="center">
 
@@ -129,27 +129,29 @@ We follow industry-standard engineering practices, security-first development an
 
 ---
 
-## 🛡️ Quality & Security Standards
+## Quality & Security Standards
 
-| ✅ Secure-by-Design Development | ✅ Role-Based Access Control (RBAC) |
-|---|---|
-| ✅ **Data Encryption & Compliance Awareness** | ✅ **Modular & Scalable Architectures** |
-| ✅ **Performance Optimization** | ✅ **Clean & Maintainable Codebases** |
+- Secure-by-design development
+- Role-based access control (RBAC)
+- Data encryption and compliance awareness
+- Modular and scalable architectures
+- Performance optimization
+- Clean and maintainable codebases
 
 ---
 
-## 🤝 Collaboration & Partnerships
+## Collaboration & Partnerships
 
 We are open to working with teams and organizations on:
 
-- 🏗️ Long-term enterprise projects
-- 🔐 Security-focused development
-- 🚀 Startup and SaaS partnerships
-- 🌍 Open-source collaborations
+- Long-term enterprise projects
+- Security-focused development
+- Startup and SaaS partnerships
+- Open-source collaborations
 
 ---
 
-## 📬 Contact
+## Contact
 
 | Channel | Details |
 |---|---|
